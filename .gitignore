@@ -6,6 +6,7 @@
 *.jpeg
 *.svg
 *.pdf
+!docs/img/*.png
 
 # Python
 __pycache__/

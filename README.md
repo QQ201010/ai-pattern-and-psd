@@ -36,6 +36,28 @@ skills/
 
 仓库里不放二进制样例（`.psd` / `.png` / `.jpg`），样例用 `samples/make_test_images.py` 现生成，避免仓库被几十 MB 的产物撑大。
 
+## 效果（下图由本仓库脚本真实跑出，不是示意稿）
+
+**JPG 海报 → 可编辑多层 PSD**，拆完再合成回来，与原始 JPG 平均像素差 0.39/255：
+
+![海报拆层前后对比](docs/img/psd-poster-before-after.png)
+
+**拆出来的每一层**（左下→右上：背景底图 → 色块 → 主体 → 投影 → 每行文字）：
+
+![海报图层](docs/img/psd-poster-layers.png)
+
+**商品图走主体抠像路线**，主体 / 投影 / 背景底图各自成层，平均像素差 0.48/255：
+
+![商品图拆层前后对比](docs/img/psd-product-before-after.png)
+
+![商品图图层](docs/img/psd-product-layers.png)
+
+**JPG / PNG → Illustrator 兼容 `.ai`**：同一张图同时出嵌入位图版（保原像素）和矢量描摹版（放大不掉线、纹理简化）：
+
+![JPG 转 AI](docs/img/jpg-to-ai.png)
+
+> 效果图在 `docs/img/`，由 `_demo/run_demo.py` 那套流程生成：先跑 `make_test_images.py` 造测试素材，再跑 `jpg2psd.py` / `image_to_ai.py`，最后把原图、合成图、逐层缩略拼到一起。
+
 ## 安装
 
 ### 1. 依赖
