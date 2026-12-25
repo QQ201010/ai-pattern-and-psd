@@ -1,4 +1,4 @@
-# 生成产物 / 二进制样例
+# 生成产物 / 二进制样例（仓库只存代码，样例用 samples/ 下的脚本现生成）
 *.psd
 *.ai
 *.png
@@ -6,7 +6,6 @@
 *.jpeg
 *.svg
 *.pdf
-!docs/**/*.png
 
 # Python
 __pycache__/
@@ -15,7 +14,6 @@ __pycache__/
 venv/
 *.egg-info/
 
-# 运行时产物
+# 运行产物
 *_图层/
-*_预览.png
 *_图层清单.json
