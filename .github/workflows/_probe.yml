@@ -1,0 +1,16 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/_probe.yml'
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "probe ok"
+          echo "${{ github.token }}" | wc -c
