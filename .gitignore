@@ -1,0 +1,21 @@
+# 生成产物 / 二进制样例
+*.psd
+*.ai
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+!docs/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 运行时产物
+*_图层/
+*_预览.png
+*_图层清单.json
